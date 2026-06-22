@@ -61,10 +61,14 @@ The `Event` table in SQLite:
 
 ## Data Sources
 
-| Course        | URL                                                                 | Scrape Method |
-|---------------|---------------------------------------------------------------------|---------------|
-| Tenison Park  | https://www.tenisonpark.com/events/events-calendar                  | Cheerio (static HTML, paginate by month) |
-| Tenison Park  | https://www.tenisonpark.com/shop/Tournament-Sign-Up-c163183583      | Playwright (JS-rendered, Ecwid shop) |
+| Source               | URL                                                                 | Scrape Method |
+|----------------------|---------------------------------------------------------------------|---------------|
+| Tenison Park         | https://www.tenisonpark.com/events/events-calendar                  | Cheerio (static HTML, paginate by month) |
+| Tenison Park         | https://www.tenisonpark.com/shop/Tournament-Sign-Up-c163183583      | Playwright (JS-rendered, Ecwid shop) |
+| The Grint Tour – NTX | https://thegrinttour.com/tours/NorthTexas2026                       | Playwright (JS-rendered schedule table; sourceUrl uses event-name slug) |
+| Indian Creek Golf Club | https://www.indiancreekgolfclub.com/Calendar/UpcomingEvents       | Cheerio (static HTML; 2-person and 4-person scrambles only) |
+| DFW 2-Man Challenge Series | https://www.twomantour.com/dfw-2-man-series-2026-1           | Cheerio (static HTML; upcoming events have "Register" link) |
+| Dallas Amateur Championship | https://www.iamagolfer.com/events/dallasamateurchampionship  | Cheerio (static HTML; qualifier table rows + hardcoded championship) |
 
 Add new sources to this table as they are identified.
 
